@@ -1,0 +1,167 @@
+<div class="container">
+  <form [formGroup]="loanForm" (ngSubmit)="submitForm()" class="form">
+    <h2>Loan Application</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="FirstName">First Name *</label>
+        <input id="FirstName" formControlName="FirstName" placeholder="First Name" />
+        <div class="error" *ngIf="isInvalid('FirstName')">
+          <small *ngIf="loanForm.get('FirstName')?.errors?.['required']">First Name is required.</small>
+          <small *ngIf="loanForm.get('FirstName')?.errors?.['maxLength']">Maximum 20 character are allowed.</small>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="middleName">Middle Name *</label>
+        <input id="middleName" formControlName="MiddleName" placeholder="Middle Name" />   
+        <div class="error" *ngIf="isInvalid('MiddleName')">
+          <small *ngIf="loanForm.get('MiddleName')?.errors?.['required']">Middle Name is required.</small>
+          <small *ngIf="loanForm.get('MiddleName')?.errors?.['maxLength']">Maximum 20 character are allowed.</small>
+        </div>     
+      </div>
+      <div class="form-group">
+        <label for="lastName">Last Name *</label>
+        <input id="lastName" formControlName="LastName" placeholder="Last Name" />  
+        <div class="error" *ngIf="isInvalid('LastName')">
+          <small *ngIf="loanForm.get('LastName')?.errors?.['required']">Last Name is required.</small>
+          <small *ngIf="loanForm.get('LastName')?.errors?.['maxLength']">Maximum 50 character are allowed.</small>
+        </div>  
+      </div>
+    </div>
+    
+    <div class="form-row">
+      <div class="form-group">
+        <label for="DOB">DOB *</label>
+        <input id="DOB" formControlName="DateOfBirth" type="date" />
+        <div class="error" *ngIf="isInvalid('DateOfBirth')">
+          <small *ngIf="loanForm.get('DateOfBirth')?.errors?.['required']">Date Of Birth is required.</small>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label for="Age">Age *</label>
+        <input id="Age" formControlName="Age" type="number" placeholder="Age" />
+        <div class="error" *ngIf="isInvalid('Age')">
+          <small *ngIf="loanForm.get('Age')?.errors?.['required']">Age is required.</small>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label for="Gender">Gender *</label>
+        <select id="Gender" formControlName="Gender">
+          <option value="Select" [defaultSelected]="true">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+        <div class="error" *ngIf="isInvalid('Gender')">
+          <small *ngIf="loanForm.get('Gender')?.errors?.['required']">Gender is required.</small>
+        </div>  
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="permenentAddress">Permanent Address *</label>
+        <input id="permenentAddress" formControlName="PermenentAddress" placeholder="Permanent Address" />
+        <div class="error" *ngIf="isInvalid('PermenentAddress')">
+          <small *ngIf="loanForm.get('PermenentAddress')?.errors?.['required']">Permenent Address is required.</small>
+          <small *ngIf="loanForm.get('PermenentAddress')?.errors?.['maxLength']">Maximum 150 character are allowed.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="residentAddress">Resident Address *</label>
+        <input id="residentAddress" formControlName="ResidentAddress" placeholder="Resident Address" />
+        <div class="error" *ngIf="isInvalid('ResidentAddress')">
+          <small *ngIf="loanForm.get('ResidentAddress')?.errors?.['required']">Resident Address is required.</small>
+          <small *ngIf="loanForm.get('ResidentAddress')?.errors?.['maxLength']">Maximum 150 character are allowed.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="mobileNumber">Mobile Number *</label>
+        <input id="mobileNumber" formControlName="MobileNumber" placeholder="Mobile Number" />
+        <div class="error" *ngIf="isInvalid('MobileNumber')">
+          <small *ngIf="loanForm.get('MobileNumber')?.errors?.['required']">Mobile Number is required.</small>
+          <small *ngIf="loanForm.get('MobileNumber')?.errors?.['maxLength']">Maximum 12 character are allowed.</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="emailID">Email ID *</label>
+        <input id="emailID" formControlName="EmailID" placeholder="EmailID" />
+        <div class="error" *ngIf="isInvalid('EmailID')">
+          <small *ngIf="loanForm.get('EmailID')?.errors?.['required']">Email ID is required.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="aadharNumber">Aadhar Number *</label>
+        <input id="aadharNumber" formControlName="AadharNumber" placeholder="Aadhar Number" />
+        <div class="error" *ngIf="isInvalid('AadharNumber')">
+          <small *ngIf="loanForm.get('AadharNumber')?.errors?.['required']">Aadhar Number is required.</small>
+          <small *ngIf="loanForm.get('AadharNumber')?.errors?.['maxLength']">Maximum 15 character are allowed.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="pANNumber">PAN Number *</label>
+        <input id="pANNumber" formControlName="PANNumber" placeholder="PANNumber" />
+        <div class="error" *ngIf="isInvalid('PANNumber')">
+          <small *ngIf="loanForm.get('PANNumber')?.errors?.['required']">PAN Number is required.</small>
+          <small *ngIf="loanForm.get('PANNumber')?.errors?.['maxLength']">Maximum 15 character are allowed.</small>
+        </div>
+      </div>      
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="occupation">Occupation *</label>
+        <input id="occupation" formControlName="Occupation" placeholder="Occupation" />
+        <div class="error" *ngIf="isInvalid('Occupation')">
+          <small *ngIf="loanForm.get('Occupation')?.errors?.['required']">Occupation is required.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="annualIncome">Annual Income *</label>
+        <input id="annualIncome" formControlName="AnnualIncome" placeholder="Annual Income" type="number" />
+        <div class="error" *ngIf="isInvalid('AnnualIncome')">
+          <small *ngIf="loanForm.get('AnnualIncome')?.errors?.['required']">Annual Income is required.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="loanAmount">Loan Amount *</label>
+        <input id="loanAmount" formControlName="LoanAmount" placeholder="Loan Amount" type="number" />
+        <div class="error" *ngIf="isInvalid('LoanAmount')">
+          <small *ngIf="loanForm.get('LoanAmount')?.errors?.['required']">Loan Amount is required.</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="loanPurpose">Loan Purpose *</label>
+        <input id="loanPurpose" formControlName="LoanPurpose" placeholder="Loan Purpose" /> 
+        <div class="error" *ngIf="isInvalid('LoanPurpose')">
+          <small *ngIf="loanForm.get('LoanPurpose')?.errors?.['required']">Loan Purpose is required.</small>
+          <small *ngIf="loanForm.get('LoanPurpose')?.errors?.['maxLength']">Maximum 150 character are allowed.</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="returnPeriodInMonths">Return Period In Months *</label>
+        <input id="returnPeriodInMonths" formControlName="ReturnPeriodInMonths" placeholder="Return Period In Months" type="number" />  
+        <div class="error" *ngIf="isInvalid('ReturnPeriodInMonths')">
+          <small *ngIf="loanForm.get('ReturnPeriodInMonths')?.errors?.['required']">Return Period In Months is required.</small>
+        </div>
+      </div>
+    </div>
+    
+    <div class="row">
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</div>

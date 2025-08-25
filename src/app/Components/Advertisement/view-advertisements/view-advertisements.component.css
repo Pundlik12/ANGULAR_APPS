@@ -1,0 +1,38 @@
+.container {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #ecdbcd, #dde4ee);
+}
+
+.header{
+  text-align: center;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  color: #333;
+  padding-top: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: #ff0055e5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 150px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+button:hover {
+  background-color: #033b26e8;
+}
+
+thead
+{
+  background-color: #033b26e8;
+  color: white;
+  font-size: larger;
+}

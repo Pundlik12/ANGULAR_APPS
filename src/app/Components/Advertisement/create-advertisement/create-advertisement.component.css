@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #ecdbcd, #dde4ee);
+}
+
+.form {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* makes each field take equal space */
+  min-width: 200px; /* prevents fields from getting too narrow */
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.form input, Select {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form button {
+  padding: 10px;
+  background-color: #ff0062d5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 110px;
+}
+
+.form button:hover {
+  background-color: hsla(212, 87%, 18%, 0.897);
+}
+
+small.text-danger {
+  font-size: 0.85em;
+  color: red;
+}

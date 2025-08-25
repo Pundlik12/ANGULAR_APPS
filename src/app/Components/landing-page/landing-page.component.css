@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+}
+
+.landing-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+
+marquee{
+  color: rgb(255, 255, 255);
+  font-size: large;
+  font-style: bold;
+}
+
+h3{
+  color: rgb(255, 255, 255);
+  font-size: large;
+  font-style: bold;
+  border-color: #f4f6f8;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 10px 16px;
+  background-color: #1abc9c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-buttons button:hover {
+  background-color: #f3eef002;
+}
+
+.hero {
+  text-align: center;
+  padding: 10px 10px;
+  background: linear-gradient(135deg, #d18787d7, #850545f3);
+  color: white;
+}
+
+.cta-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background-color: #64b408d2;
+  color: white;
+}
+
+/* .ads {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.ad-banner {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+} */
+
+.ads {
+  margin-top: 5px;
+}
+
+.ad-card {
+  display: inline-block;
+  width: 250px;
+  margin: 15px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.ad-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2c3e50;
+  color: white;
+  margin-top: auto;
+}

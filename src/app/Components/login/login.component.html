@@ -1,0 +1,28 @@
+<!-- <div class="login-wrapper">
+  <form (ngSubmit)="Login()" class="login-form">
+    <h2>Login</h2>
+    <input [(ngModel)]="model.username" name="username" placeholder="Enter the User name" required />
+    <input [(ngModel)]="model.password" name="password" type="password" placeholder="Enter the password" required />
+    <button type="submit">Login</button>
+  </form>
+</div> -->
+
+<div class="container">
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+    <h2>Login</h2>
+    <label for="email">Email ID *</label>
+    <input type="email" id="email" formControlName="EmailID" placeholder="Enter your email" />
+    <div *ngIf="loginForm.get('EmailID')?.invalid && (loginForm.get('EmailID')?.dirty || loginForm.get('EmailID')?.touched)">
+      <small class="text-danger" *ngIf="loginForm.get('EmailID')?.errors?.['required']">Email is required.</small>
+      <small class="text-danger" *ngIf="loginForm.get('EmailID')?.errors?.['email']">Invalid email format.</small>
+    </div>
+
+    <label for="password">Password *</label>
+    <input type="password" id="password" formControlName="PasswordHash" placeholder="Enter your password" />
+    <div *ngIf="loginForm.get('PasswordHash')?.invalid && (loginForm.get('PasswordHash')?.dirty || loginForm.get('PasswordHash')?.touched)">
+      <small class="text-danger" *ngIf="loginForm.get('PasswordHash')?.errors?.['required']">Password is required.</small>
+    </div>
+
+    <button type="submit">Login</button>
+  </form>
+</div>

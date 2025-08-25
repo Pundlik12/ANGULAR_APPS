@@ -1,0 +1,26 @@
+<div class="container">
+    <h2 class="header">Advertisements List</h2>
+
+    <button (click)="createAdvertisement()">Create Advertisement</button>
+
+    <div class="table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Update</th>
+                    <!-- <th>Delete</th> -->
+                    <th>Title</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let adv of this.advertisements">
+                    <td><button name="Update" (click)="editAdvertisement(1)">Edit</button></td>
+                    <!-- <td><button name="Delete" (click)="Delete()">Delete</button></td> -->
+                    <td>{{adv.title}}</td>
+                    <td>{{adv.description}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

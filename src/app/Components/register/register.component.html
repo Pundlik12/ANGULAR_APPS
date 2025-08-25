@@ -1,0 +1,80 @@
+<!-- <div class="register-wrapper">
+  <form (ngSubmit)="Register()" class="register-form">
+    <h2>Create Account</h2>
+    <label for="name">Full Name</label>
+    <input [(ngModel)]="model.username" name="username" placeholder="Enter the user name" required />
+
+    <label for="email">Email</label>
+    <input [(ngModel)]="model.email" name="email" placeholder="Enter the email address" required />
+
+    <label for="password">Password</label>
+    <input [(ngModel)]="model.password" name="password" type="password" placeholder="Enter the password" required />
+
+    <label for="confirmPassword">Confirm Password</label>
+    <input [(ngModel)]="model.password" name="confirmpassword" type="password" placeholder="Enter the confirm password" required />
+
+    <button type="submit">Register</button>
+  </form>
+</div> -->
+
+<div class="container">
+  <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="form">
+    <h2>Register</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="FirstName">First Name *</label>
+        <input type="text" id="FirstName" formControlName="firstName" placeholder="First name" />
+        <div *ngIf="registerForm.get('firstName')?.invalid && (registerForm.get('firstName')?.dirty || registerForm.get('firstName')?.touched)">
+          <small class="text-danger" *ngIf="registerForm.get('firstName')?.errors?.['required']">First Name is required.</small>
+        </div>
+      </div>         
+      <div class="form-group">
+          <label for="MiddleName">Middle Name *</label>
+          <input type="text" id="MiddleName" formControlName="middleName" placeholder="Middle name" />
+          <div *ngIf="registerForm.get('middleName')?.invalid && (registerForm.get('middleName')?.dirty || registerForm.get('middleName')?.touched)">
+            <small class="text-danger" *ngIf="registerForm.get('middleName')?.errors?.['required']">Middle Name is required.</small>
+          </div>
+      </div>
+      <div class="form-group">
+        <label for="LastName">Last Name *</label>
+        <input type="text" id="LastName" formControlName="lastName" placeholder="Last name" />
+        <div *ngIf="registerForm.get('lastName')?.invalid && (registerForm.get('lastName')?.dirty || registerForm.get('lastName')?.touched)">
+          <small class="text-danger" *ngIf="registerForm.get('lastName')?.errors?.['required']">Last Name is required.</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="emailId">Email ID *</label>
+        <input type="email" id="emailId" formControlName="emailID" placeholder="Email ID" />
+        <div *ngIf="registerForm.get('emailID')?.invalid && (registerForm.get('emailID')?.dirty || registerForm.get('emailID')?.touched)">
+          <small class="text-danger" *ngIf="registerForm.get('emailID')?.errors?.['required']">Email ID is required.</small>
+          <small class="text-danger" *ngIf="registerForm.get('emailID')?.errors?.['email']">Invalid email format.</small>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="Password">Password *</label>
+        <input type="password" id="Password" formControlName="passwordHash" placeholder="Password" />      
+        <div *ngIf="registerForm.get('passwordHash')?.invalid && (registerForm.get('passwordHash')?.dirty || registerForm.get('passwordHash')?.touched)">
+          <small class="text-danger" *ngIf="registerForm.get('passwordHash')?.errors?.['required']">Password is required.</small>
+        </div>  
+      </div>
+      <div class="form-group">
+        <label for="Role">Role *</label>
+        <select id="Role" formControlName="roleIDs">
+          <option value="0" [defaultSelected]="true">Select</option>
+          <option value="1">Admin</option>
+          <option value="2">User</option>
+        </select>
+        <div *ngIf="registerForm.get('roleIDs')?.invalid && (registerForm.get('roleIDs')?.dirty || registerForm.get('roleIDs')?.touched)">
+          <small class="text-danger" *ngIf="registerForm.get('roleIDs')?.errors?.['required']">Role is required.</small>
+        </div>
+      </div>
+    </div>
+    
+    <div class="form-row">
+      <button type="submit">Register</button>  
+    </div>
+  </form>
+</div>

@@ -1,0 +1,30 @@
+<div class="dashboard">
+  <aside class="sidebar">
+    <h2>Welcome to SANKALP</h2>
+    <nav>
+      <a routerLink="/dashboard">Dashboard</a>
+      <a (click)="ViewAdvertisements()">Advertisement</a>
+      <a (click)="RegisterUser()">Create New User</a>
+      <!-- <a routerLink="/profile">Profile</a>
+      <a routerLink="/settings">Settings</a> -->
+      <a (click)="Logout()">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <h1>Sankalp Co-Operative credit society</h1>
+    </header>
+
+    <section class="content">
+      <div class="card">
+        <h3>Welcome!</h3>
+        <p>This is your dashboard overview.</p>
+      </div>
+      <div class="card">
+        <h3>Stats</h3>
+        <p>Users: 120 | Sales: ₹45,000</p>
+      </div>
+    </section>
+  </main>
+</div>

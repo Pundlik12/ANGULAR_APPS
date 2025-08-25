@@ -1,0 +1,7 @@
+{
+  "apiUrls": {
+    "authService": "https://localhost:7001/api/Auth",
+    "loanService": "https://localhost:7002/api/loan",
+    "advertisementService": "https://localhost:7003/api/advertisement"
+  }
+}

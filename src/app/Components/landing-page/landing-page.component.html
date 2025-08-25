@@ -1,0 +1,46 @@
+<div class="landing-page">
+  <header class="navbar">
+    <h1 class="logo">Sankalp Co-Operative credit society</h1>
+    <div class="nav-buttons">
+      <button (click)="Login()">Login</button>
+      <!-- <button (click)="Register()">Register</button> -->
+      <button (click)="ContactMe()">Contact Me</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <marquee> <h1>Welcome to Sankalp Co-Operative credit society</h1></marquee>
+    <h3><p>Your trusted partner in digital banking.</p></h3>
+    <button (click)="OpenAccount()" class="cta-button">Open Account</button>
+    <span> . </span>
+    <button (click)="ApplyForLoan()" class="cta-button">Apply For Loan</button>
+  </section>
+
+  <section class="ads">
+    <h2>Our Latest Offers</h2>
+    <div class="ad-card" *ngFor="let ad of ads">
+      <img [src]="ad.image" alt="Ad Image" />
+      <h3>{{ ad.title }}</h3>
+      <p>{{ ad.description }}</p>
+    </div>
+  </section>
+
+  <!-- <section class="ads">
+    <div class="ad-banner">
+      <h3>💳 Credit Card Offer</h3>
+      <p>Get up to ₹5,000 cashback on your first transaction.</p>
+    </div>
+    <div class="ad-banner">
+      <h3>📈 Investment Plans</h3>
+      <p>Grow your wealth with our smart investment options.</p>
+    </div>
+    <div class="ad-banner">
+      <h3>📈 Investment Plans</h3>
+      <p>Grow your wealth with our smart investment options.</p>
+    </div>
+  </section> -->
+
+  <footer class="footer">
+    <p>© 2025 Sankalp. All rights reserved.</p>
+  </footer>
+</div>
